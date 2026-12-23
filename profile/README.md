@@ -21,6 +21,6 @@
 
 ## 相关专题
 
-[Unity 总目录与通用组件](https://github.com/AboutUnity) · [游戏开发实验与跨领域示例](https://github.com/Game-Challenge) · [跨引擎游戏开发与完整作品](https://github.com/AboutGame) · [AI 模型与应用](https://github.com/CollectAIRelated) · [技术实践与个人收藏](https://github.com/Long-breath-to-cover-my-tears)
+[Unity 总目录与通用组件](https://github.com/AboutUnity) · [游戏开发实验室](https://github.com/Game-Challenge) · [跨引擎游戏开发与完整作品](https://github.com/AboutGame) · [AI 应用与集成](https://github.com/CollectAIRelated) · [技术实践与源码收藏](https://github.com/Long-breath-to-cover-my-tears)
 
 [查看全部仓库](https://github.com/orgs/AboutGamePhysics/repositories)
