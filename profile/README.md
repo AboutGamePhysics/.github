@@ -17,7 +17,7 @@
 
 ## 相关项目
 
-[AboutUnityPhysics/UnityPhysXPlugin](https://github.com/AboutUnityPhysics/UnityPhysXPlugin) · [Game-Challenge/Box2DSharp](https://github.com/Game-Challenge/Box2DSharp)
+[AboutUnityPhysics/UnityPhysXPlugin](https://github.com/AboutUnityPhysics/UnityPhysXPlugin) · [AboutGamePhysics/Box2DSharp](https://github.com/AboutGamePhysics/Box2DSharp)
 
 ## 相关专题
 
